@@ -2341,9 +2341,9 @@ checksum = "e6d5a32815ae3f33302d95fdcb2ce17862f8c65363dcfd29360480ba1001fc9c"
 
 [[package]]
 name = "fusevm"
-version = "0.26.9"
+version = "0.26.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "52e9c630b03b4cd39bdec854806a9f6b93f24e29c9e0c7008a9d80b67c291d32"
+checksum = "55f9f09aa97a2bf3ee23bd026d216a1d94624fabddc333d5bb96a0c3de9dc01c"
 dependencies = [
  "base64 0.22.1",
  "bincode",
@@ -9657,7 +9657,7 @@ checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
 
 [[package]]
 name = "znative"
-version = "0.13.57"
+version = "0.13.88"
 
 [[package]]
 name = "zopfli"
@@ -9673,7 +9673,7 @@ dependencies = [
 
 [[package]]
 name = "zshrs"
-version = "0.13.57"
+version = "0.13.88"
 dependencies = [
  "bincode",
  "bitflags 2.13.1",
@@ -9729,7 +9729,7 @@ dependencies = [
 
 [[package]]
 name = "zshrs-daemon"
-version = "0.13.57"
+version = "0.13.88"
 dependencies = [
  "axum",
  "base64 0.22.1",
@@ -9767,7 +9767,7 @@ dependencies = [
 
 [[package]]
 name = "zshrs-native"
-version = "0.1.55"
+version = "0.1.56"
 dependencies = [
  "arblang",
  "crossterm 0.29.0",
